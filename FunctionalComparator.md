@@ -1,8 +1,3 @@
----
-title: "On functional-style comparators in Java 8"
-date: 2015-04-25
-author: Marco Torchiano
----
 On functional-style comparators in Java 8
 =========================================
 _Marco Torchiano - Version 1.1 - 25 April 2015_
