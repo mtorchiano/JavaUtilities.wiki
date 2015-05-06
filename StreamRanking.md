@@ -556,4 +556,4 @@ supplier, instead of `TreeMap::new`:
 ```
 
 The complete code for the generics solution is available in class 
-[StreamRanking](JavaUtilities/src/it/polito/utility/stream/Ranking.java)
+[StreamRanking](/mtorchiano/JavaUtilities/src/it/polito/utility/stream/Ranking.java)
